@@ -4,8 +4,8 @@
 const PROJECTS = [
   {
     name: 'Kulkasku', sub: 'Pengingat sayur & buah sebelum layu', kind: 'Mobile · Web',
-    demo: 'https://mitafbr.github.io/kulkasku/',
-    apk: 'https://github.com/mitafbr/kulkasku/releases/download/v1.0.5/app-release.apk',
+    demo: 'https://kulkasku-blue.vercel.app/',
+    apk: 'https://github.com/mitafbr/kulkasku/releases/latest/download/app-release.apk',
     code: 'https://github.com/mitafbr/kulkasku',
     c: ['#9fe0a6', '#ffb27a', '#dff5d2'],
     desc: 'Sayur di kulkas sering ketahuan layu pas udah telat? Kulkasku menghitung tanggal layunya dari tanggal beli dan suhu kulkas, lalu mengingatkan sehari sebelumnya. Isinya tampil di kulkas dua pintu yang bisa dibuka, ditemani maskot Mumu. Tugas akhir Bootcamp BTNG 2026 Divisi Mobile.',
@@ -22,13 +22,12 @@ const PROJECTS = [
     tags: ['JavaScript', 'MapLibre', 'OpenStreetMap', 'Flutter', 'Android']
   },
   {
-    name: 'RODAKES', sub: 'Rotasi Optimal Distribusi Alat Kesehatan', kind: 'Web · Mobile',
-    status: 'Repo privat',
-    demo: '',   // link website yang sudah online, contoh: 'https://mitafbr.github.io/areaku/'
-    code: '',   // link repo GitHub, contoh: 'https://github.com/mitafbr/areaku'
+    name: 'RODAKES', sub: 'Rotasi Optimal Distribusi Alat Kesehatan', kind: 'Web',
+    demo: 'https://mitafbr.github.io/Rodakes-Teratai/',
+    code: 'https://github.com/mitafbr/Rodakes-Teratai',
     c: ['#6cb8ff', '#6fe0b0', '#b9dcff'],
-    desc: 'Alat kesehatan tidak selalu harus dibeli, kok. RODAKES mempertemukan yang butuh dengan komunitas yang punya, lewat model subsidi silang. Lengkap dengan landing page, area peminjam, dan dashboard admin.',
-    tags: ['Flutter', 'HTML', 'CSS', 'JavaScript']
+    desc: 'Alat kesehatan tidak selalu harus dibeli, kok. RODAKES mempertemukan warga Semarang yang butuh dengan tetangga yang punya alat menganggur. Uang ditahan di rekening bersama sampai alat kembali, dan sebagian sewa masuk Dana Sosial untuk meringankan peminjam prioritas. Website-nya berisi beranda, katalog, dan galeri dashboard; sistem lengkapnya ada di repo.',
+    tags: ['PHP', 'MariaDB', 'Docker', 'JavaScript', 'WebGL']
   },
   {
     name: 'GeoMedik', sub: 'Pemetaan layanan kesehatan', kind: 'UI/UX',
