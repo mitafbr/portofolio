@@ -13,12 +13,13 @@ const PROJECTS = [
   },
   {
     name: 'AREAKU', sub: 'Radar usaha lokal di sekitarku', kind: 'Web · Mobile',
-    status: 'Sedang dikembangkan',
-    demo: '',   // link website yang sudah online, contoh: 'https://mitafbr.github.io/areaku/'
-    code: '',   // link repo GitHub, contoh: 'https://github.com/mitafbr/areaku'
+    status: 'Versi demo',
+    demo: 'https://mitafbr.github.io/areaku/',
+    apk: 'https://github.com/mitafbr/areaku/releases/latest/download/AREAKU.apk',
+    code: 'https://github.com/mitafbr/areaku',
     c: ['#8fe3c8', '#ff9d8a', '#9cc5a1'],
-    desc: 'Pernah mencari gerobak langganan tapi ternyata sudah pindah? AREAKU hadir untuk itu: peta UMKM yang berpindah-pindah, mulai dari gerobak keliling, PKL, sampai pasar mingguan. Penjual juga bisa menandai lapaknya sendiri.',
-    tags: ['Leaflet', 'OpenStreetMap', 'Flutter', 'Supabase']
+    desc: 'Pernah mencari gerobak langganan tapi ternyata sudah pindah? AREAKU hadir untuk itu: peta gerobak keliling, PKL, dan pasar kaget di sekitarmu, lengkap dengan status buka atau tutup dan rute jalan kaki. Pedagang cukup menekan ON saat mulai jualan. Proyek tim, bagianku sebagai CTO: pengembangan dan desain.',
+    tags: ['JavaScript', 'MapLibre', 'OpenStreetMap', 'Flutter', 'Android']
   },
   {
     name: 'RODAKES', sub: 'Rotasi Optimal Distribusi Alat Kesehatan', kind: 'Web · Mobile',
