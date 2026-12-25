@@ -83,13 +83,20 @@ const PROJECTS = [
     tags: ['Figma', 'UI/UX', 'Web']
   },
   {
-    name: 'Gesture Voice', sub: 'Perkenalan lewat gerakan tangan', kind: 'Web · Computer Vision',
-    status: 'Segera online',
-    demo: '',
+    name: 'Gesture Voice', sub: 'Bicara lewat gerakan tangan', kind: 'Web · Computer Vision',
+    demo: 'https://gesture-voice-lily.vercel.app/',
     code: '',
     c: ['#3fd0bd', '#ffe08a', '#a7efe4'],
-    desc: 'Kenalan tanpa mengetik. Kamera membaca jumlah jari yang diangkat, lalu halaman merespons dengan teks dan suara. Semuanya berjalan langsung di browser.',
-    tags: ['JavaScript', 'Hand Tracking', 'Text to Speech']
+    desc: 'Satu jari, satu lily menyala, satu kalimat terucap. Tulis naskahmu, lalu angkat 1 sampai 5 jari di depan kamera: kalimatnya dibacakan dengan rekaman suaramu sendiri atau suara bawaan browser. Video, naskah, dan rekaman tetap di perangkatmu. Masuknya pakai akun Google.',
+    tags: ['JavaScript', 'MediaPipe', 'Hand Tracking', 'Text to Speech', 'Firebase']
+  },
+  {
+    name: 'FrozFlow', sub: 'Pemesanan frozen food ke supplier', kind: 'Web',
+    demo: 'https://frozflow.vercel.app/',
+    code: '',
+    c: ['#29b6f6', '#ffb27a', '#bfe6ff'],
+    desc: 'Empat toko frozen food, satu peta kota. FrozFlow mencatat pesanan ke supplier dari barang dan jumlah, toko tujuan, jadwal datang, tagihan, sampai jatuh tempo, dengan hak akses berbeda untuk tiap peran. Tugas UAS Rekayasa Perangkat Lunak (RPL). Isi sistemnya hanya bisa dibuka dengan akun terdaftar.',
+    tags: ['Laravel', 'PHP', 'MySQL', 'Blade', 'JavaScript']
   }
 ];
 
