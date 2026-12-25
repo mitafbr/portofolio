@@ -94,6 +94,11 @@ const PROJECTS = [
     name: 'FrozFlow', sub: 'Pemesanan frozen food ke supplier', kind: 'Web',
     demo: 'https://frozflow.vercel.app/',
     code: '',
+    shots: [   // screenshot memakai data contoh, bukan data asli
+      ['img/frozflow-peta.webp', 'Peta cabang 3D dengan kiriman dan jatuh tempo'],
+      ['img/frozflow-pesanan.webp', 'Daftar pesanan ke supplier'],
+      ['img/frozflow-tagihan.webp', 'Daftar tagihan dan jatuh tempo']
+    ],
     c: ['#29b6f6', '#ffb27a', '#bfe6ff'],
     desc: 'Empat toko frozen food, satu peta kota. FrozFlow mencatat pesanan ke supplier dari barang dan jumlah, toko tujuan, jadwal datang, tagihan, sampai jatuh tempo, dengan hak akses berbeda untuk tiap peran. Tugas UAS Rekayasa Perangkat Lunak (RPL). Isi sistemnya hanya bisa dibuka dengan akun terdaftar.',
     tags: ['Laravel', 'PHP', 'MySQL', 'Blade', 'JavaScript']
@@ -115,14 +120,17 @@ function show(i, byUser) {
     + (p.code ? `<a class="btn" href="${p.code}" target="_blank" rel="noopener">Lihat kode ↗</a>` : '')
     + (p.status ? `<span class="soon">${p.status}</span>` : '')
     || '<span class="soon">Link menyusul</span>';
+  const buka = (isi, attr = '') => p.demo ? `<a href="${p.demo}" target="_blank" rel="noopener"${attr}>${isi}</a>` : isi;
+  const shots = p.shots ? `<div class="shots">${p.shots.map(([src, alt]) => buka(`<img src="${src}" alt="${alt}" width="1280" height="800">`, ` title="${alt}"`)).join('')}</div>` : '';
   info.innerHTML = `<div class="fade">
       <div class="idx">${String(current + 1).padStart(2, '0')}</div>
       <span class="kind">${p.kind}</span>
-      <h3>${p.name}</h3>
+      <h3>${buka(p.name)}</h3>
       <div class="sub">${p.sub}</div>
       <p>${p.desc}</p>
       <div class="tags">${p.tags.map(t => `<span>${t}</span>`).join('')}</div>
       <div class="links">${links}</div>
+      ${shots}
       <div class="stage-nav">
         <span></span>
         <div class="arrows"><button id="prev" aria-label="Proyek sebelumnya">‹</button><button id="next" aria-label="Proyek berikutnya">›</button></div>
