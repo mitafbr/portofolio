@@ -13,7 +13,7 @@ const PROJECTS = [
   },
   {
     name: 'AREAKU', sub: 'Radar usaha lokal di sekitarku', kind: 'Web · Mobile',
-    status: 'Versi demo',
+    status: '',
     demo: 'https://mitafbr.github.io/areaku/',
     apk: 'https://github.com/mitafbr/areaku/releases/latest/download/AREAKU.apk',
     code: 'https://github.com/mitafbr/areaku',
