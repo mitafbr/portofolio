@@ -7,6 +7,11 @@ const PROJECTS = [
     demo: 'https://kulkasku-blue.vercel.app/',
     apk: 'https://github.com/mitafbr/kulkasku/releases/latest/download/app-release.apk',
     code: 'https://github.com/mitafbr/kulkasku',
+    shots: [   // screenshot memakai data contoh, bukan data asli
+      ['img/kulkasku-kulkas.webp', 'Kulkas dua pintu yang terbuka dengan daftar isinya'],
+      ['img/kulkasku-detail.webp', 'Detail bahan dengan perkiraan tanggal layu'],
+      ['img/kulkasku-riwayat.webp', 'Riwayat bahan yang dipakai dan dibuang']
+    ],
     c: ['#9fe0a6', '#ffb27a', '#dff5d2'],
     desc: 'Sayur di kulkas sering ketahuan layu pas udah telat? Kulkasku menghitung tanggal layunya dari tanggal beli dan suhu kulkas, lalu mengingatkan sehari sebelumnya. Isinya tampil di kulkas dua pintu yang bisa dibuka, ditemani maskot Mumu. Tugas akhir Bootcamp BTNG 2026 Divisi Mobile.',
     tags: ['Flutter', 'Dart', 'Supabase', 'REST API', 'Android']
@@ -17,6 +22,11 @@ const PROJECTS = [
     demo: 'https://mitafbr.github.io/areaku/',
     apk: 'https://github.com/mitafbr/areaku/releases/latest/download/AREAKU.apk',
     code: 'https://github.com/mitafbr/areaku',
+    shots: [   // screenshot memakai data contoh, bukan data asli
+      ['img/areaku-peta.webp', 'Peta gerobak dan warung di sekitar'],
+      ['img/areaku-lapak.webp', 'Beranda pedagang dengan lapak ON'],
+      ['img/areaku-pedagang.webp', 'Halaman masuk untuk pedagang']
+    ],
     c: ['#8fe3c8', '#ff9d8a', '#9cc5a1'],
     desc: 'Pernah mencari gerobak langganan tapi ternyata sudah pindah? AREAKU hadir untuk itu: peta gerobak keliling, PKL, dan pasar kaget di sekitarmu, lengkap dengan status buka atau tutup dan rute jalan kaki. Pedagang cukup menekan ON saat mulai jualan. Proyek tim, bagianku sebagai CTO: pengembangan dan desain.',
     tags: ['JavaScript', 'MapLibre', 'OpenStreetMap', 'Flutter', 'Android']
@@ -25,6 +35,11 @@ const PROJECTS = [
     name: 'RODAKES', sub: 'Rotasi Optimal Distribusi Alat Kesehatan', kind: 'Web',
     demo: 'https://mitafbr.github.io/Rodakes-Teratai/',
     code: 'https://github.com/mitafbr/Rodakes-Teratai',
+    shots: [   // screenshot memakai data contoh, bukan data asli
+      ['img/rodakes-beranda.webp', 'Beranda RODAKES dengan bunga teratai'],
+      ['img/rodakes-peminjam.webp', 'Beranda peminjam'],
+      ['img/rodakes-alat.webp', 'Halaman kelola alat']
+    ],
     c: ['#6cb8ff', '#6fe0b0', '#b9dcff'],
     desc: 'Alat kesehatan tidak selalu harus dibeli, kok. RODAKES mempertemukan warga Semarang yang butuh dengan tetangga yang punya alat menganggur. Uang ditahan di rekening bersama sampai alat kembali, dan sebagian sewa masuk Dana Sosial untuk meringankan peminjam prioritas. Website-nya berisi beranda, katalog, dan galeri dashboard; sistem lengkapnya ada di repo.',
     tags: ['PHP', 'MariaDB', 'Docker', 'JavaScript', 'WebGL']
@@ -86,6 +101,11 @@ const PROJECTS = [
     name: 'Gesture Voice', sub: 'Bicara lewat gerakan tangan', kind: 'Web · Computer Vision',
     demo: 'https://gesture-voice-lily.vercel.app/',
     code: '',
+    shots: [   // screenshot memakai data contoh, bukan data asli
+      ['img/gesture-naskah.webp', 'Tiga lily menyala saat kalimat ketiga diucapkan'],
+      ['img/gesture-masuk.webp', 'Halaman masuk Gesture Voice'],
+      ['img/gesture-tutorial.webp', 'Tutorial menyalakan kamera']
+    ],
     c: ['#3fd0bd', '#ffe08a', '#a7efe4'],
     desc: 'Satu jari, satu lily menyala, satu kalimat terucap. Tulis naskahmu, lalu angkat 1 sampai 5 jari di depan kamera: kalimatnya dibacakan dengan rekaman suaramu sendiri atau suara bawaan browser. Video, naskah, dan rekaman tetap di perangkatmu. Masuknya pakai akun Google.',
     tags: ['JavaScript', 'MediaPipe', 'Hand Tracking', 'Text to Speech', 'Firebase']
@@ -121,7 +141,7 @@ function show(i, byUser) {
     + (p.status ? `<span class="soon">${p.status}</span>` : '')
     || '<span class="soon">Link menyusul</span>';
   const buka = (isi, attr = '') => p.demo ? `<a href="${p.demo}" target="_blank" rel="noopener"${attr}>${isi}</a>` : isi;
-  const shots = p.shots ? `<div class="shots">${p.shots.map(([src, alt]) => buka(`<img src="${src}" alt="${alt}" width="1280" height="800">`, ` title="${alt}"`)).join('')}</div>` : '';
+  const shots = p.shots ? `<div class="shots">${p.shots.map(([src, alt]) => `<div class="shot-item">${buka(`<img src="${src}" alt="${alt}" width="1280" height="800">`, ` title="${alt}"`)}</div>`).join('')}</div>` : '';
   info.innerHTML = `<div class="fade">
       <div class="idx">${String(current + 1).padStart(2, '0')}</div>
       <span class="kind">${p.kind}</span>
