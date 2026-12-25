@@ -219,9 +219,10 @@
   .info h3 a { color: inherit; text-decoration: none; }
   .info h3 a:hover { color: var(--a1); }
   .shots { display: grid; grid-template-columns: 2fr 1fr; gap: 10px; margin-top: 22px; }
-  .shots a { display: block; overflow: hidden; border-radius: 12px; border: 1px solid var(--line); transition: border-color .2s ease; }
-  .shots a:first-child { grid-row: span 2; }
-  .shots a:hover { border-color: var(--a1); }
+  .shot-item { display: block; overflow: hidden; border-radius: 12px; border: 1px solid var(--line); transition: border-color .2s ease; }
+  .shot-item:first-child { grid-row: span 2; }
+  .shot-item:has(a):hover { border-color: var(--a1); }
+  .shot-item a { display: block; height: 100%; }
   .shots img { display: block; width: 100%; height: 100%; object-fit: cover; }
   .soon { align-self: center; font-size: .8rem; color: var(--muted); padding: 8px 14px; border: 1px dashed var(--line); border-radius: 999px; }
   .scene.linked { cursor: pointer; }
