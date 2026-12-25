@@ -67,7 +67,8 @@ const PROJECTS = [
   },
   {
     name: 'SAVIOR', sub: 'Smart Ambulance and Vital Incident Optimization Response', kind: 'Web · Proyek tim',
-    demo: 'https://nawfdev.github.io/savior-semarang/',   // link website yang sudah online, contoh: 'https://mitafbr.github.io/areaku/'
+    status: 'Privat',
+    demo: '',
     code: '',   // link repo GitHub, contoh: 'https://github.com/mitafbr/areaku'
     c: ['#ffffff', '#ff6b6b', '#ffb4a8'],
     desc: 'Laporan fiktif itu red flag untuk layanan darurat. SAVIOR memvalidasi laporan 112 Kota Semarang dengan bukti foto, GPS, dan metadata, lengkap dengan dashboard terpisah untuk tiap peran. Proyek tim untuk GEMASTIK XIX 2026 Divisi Kota Cerdas.',
