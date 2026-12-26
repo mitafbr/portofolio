@@ -77,9 +77,9 @@ const PROJECTS = [
     demo: '',   // link website yang sudah online
     code: '',   // link repo GitHub
     shots: [
-      ['img/sipeka-dashboard.webp', 'Dashboard ketinggian sampah dan gas'],
       ['img/sipeka-riwayat.webp', 'Riwayat data harian'],
-      ['img/sipeka-profil.webp', 'Profil proyek dan spesifikasi teknis']
+      ['img/sipeka-tren.webp', 'Grafik ketinggian sampah dan gas'],
+      ['img/sipeka-tong.webp', 'Perkiraan isi tong sampah']
     ],
     c: ['#9be37a', '#ffb347', '#d3f5c4'],
     desc: 'Tempat sampah yang bisa lapor sendiri. Sensor memantau seberapa penuh isinya dan kualitas udara di sekitarnya, lalu mengirim notifikasi ke Telegram. Proyek kelompok mata kuliah IoT.',
