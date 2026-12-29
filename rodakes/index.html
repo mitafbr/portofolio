@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beranda · RODAKES</title>
+<meta name="description" content="RODAKES — Rotasi Optimal Distribusi Alat Kesehatan. Pinjam alat kesehatan dari tetangga dengan aman.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css?v=3">
+<link rel="stylesheet" href="assets/css/public.css?v=3">
+</head>
+<body data-theme="turquoise" class="">
+<div id="app" class="app">
+<div class="pondbg" aria-hidden="true"><canvas id="rdkWater" class="wgl"></canvas><div class="pb-cl" style="left:-7%;top:7%;width:160px;animation-delay:-3s"><img class="pb-pad" src="assets/img/pad.webp" alt="" style="transform:rotate(25deg)"><div class="pb-on"><div class="rl rl-top"><img class="rl-sh" src="assets/img/lotus_top.webp" alt="" aria-hidden="true"><span class="rl-glow" aria-hidden="true"></span><span class="rl-rip" aria-hidden="true"></span><span class="rl-rip r2" aria-hidden="true"></span><span class="rl-rip r3" aria-hidden="true"></span><div class="rl-bl"><div class="rl-bob"><img class="rl-base" src="assets/img/lotus_top.webp" alt=""><div class="rl-iw"><img class="rl-in" src="assets/img/lotus_top_in.webp" alt="" aria-hidden="true"></div></div></div></div></div></div><img class="pb-pad pb-sm" src="assets/img/pad.webp" alt="" style="left:6%;top:calc(7% + 83px);width:72px;transform:rotate(163deg)"><div class="pb-cl" style="right:-8%;top:14%;width:187px;animation-delay:-0s"><img class="pb-pad" src="assets/img/pad.webp" alt="" style="transform:rotate(305deg)"><img class="pb-bud" src="assets/img/bud.webp" alt="" style="left:39%"></div><div class="pb-cl" style="left:-3%;top:26%;width:181px;animation-delay:-16s"><img class="pb-pad" src="assets/img/pad.webp" alt="" style="transform:rotate(168deg)"></div><div class="pb-cl" style="right:4%;top:34%;width:202px;animation-delay:-5s"><img class="pb-pad" src="assets/img/pad.webp" alt="" style="transform:rotate(212deg)"><img class="pb-bud" src="assets/img/bud.webp" alt="" style="left:49%"></div><img class="pb-pad pb-sm" src="assets/img/pad.webp" alt="" style="right:14%;top:calc(34% + 95px);width:90px;transform:rotate(219deg)"><div class="pb-cl" style="left:-3%;top:43%;width:192px;animation-delay:-7s"><img class="pb-pad" src="assets/img/pad.webp" alt="" style="transform:rotate(251deg)"><div class="pb-on"><div class="rl rl-top"><img class="rl-sh" src="assets/img/lotus_top.webp" alt="" aria-hidden="true"><span class="rl-glow" aria-hidden="true"></span><span class="rl-rip" aria-hidden="true"></span><span class="rl-rip r2" aria-hidden="true"></span><span class="rl-rip r3" aria-hidden="true"></span><div class="rl-bl"><div class="rl-bob"><img class="rl-base" src="assets/img/lotus_top.webp" alt=""><div class="rl-iw"><img class="rl-in" src="assets/img/lotus_top_in.webp" alt="" aria-hidden="true"></div></div></div></div></div></div><img class="pb-pad pb-sm" src="assets/img/pad.webp" alt="" style="left:10%;top:calc(43% + 95px);width:86px;transform:rotate(32deg)"><div class="pb-cl" style="right:-1%;top:48%;width:172px;animation-delay:-15s"><img class="pb-pad" src="assets/img/pad.webp" alt="" style="transform:rotate(130deg)"><div class="pb-on"><div class="rl rl-top"><img class="rl-sh" src="assets/img/lotus_top.webp" alt="" aria-hidden="true"><span class="rl-glow" aria-hidden="true"></span><span class="rl-rip" aria-hidden="true"></span><span class="rl-rip r2" aria-hidden="true"></span><span class="rl-rip r3" aria-hidden="true"></span><div class="rl-bl"><div class="rl-bob"><img class="rl-base" src="assets/img/lotus_top.webp" alt=""><div class="rl-iw"><img class="rl-in" src="assets/img/lotus_top_in.webp" alt="" aria-hidden="true"></div></div></div></div></div></div><img class="pb-pad pb-sm" src="assets/img/pad.webp" alt="" style="right:8%;top:calc(48% + 123px);width:77px;transform:rotate(250deg)"><div class="pb-cl" style="left:2%;top:57%;width:214px;animation-delay:-19s"><img class="pb-pad" src="assets/img/pad.webp" alt="" style="transform:rotate(219deg)"><div class="pb-on"><div class="rl rl-top"><img class="rl-sh" src="assets/img/lotus_top.webp" alt="" aria-hidden="true"><span class="rl-glow" aria-hidden="true"></span><span class="rl-rip" aria-hidden="true"></span><span class="rl-rip r2" aria-hidden="true"></span><span class="rl-rip r3" aria-hidden="true"></span><div class="rl-bl"><div class="rl-bob"><img class="rl-base" src="assets/img/lotus_top.webp" alt=""><div class="rl-iw"><img class="rl-in" src="assets/img/lotus_top_in.webp" alt="" aria-hidden="true"></div></div></div></div></div></div><div class="pb-cl" style="right:2%;top:66%;width:193px;animation-delay:-23s"><img class="pb-pad" src="assets/img/pad.webp" alt="" style="transform:rotate(359deg)"><div class="pb-on"><div class="rl rl-top"><img class="rl-sh" src="assets/img/lotus_top.webp" alt="" aria-hidden="true"><span class="rl-glow" aria-hidden="true"></span><span class="rl-rip" aria-hidden="true"></span><span class="rl-rip r2" aria-hidden="true"></span><span class="rl-rip r3" aria-hidden="true"></span><div class="rl-bl"><div class="rl-bob"><img class="rl-base" src="assets/img/lotus_top.webp" alt=""><div class="rl-iw"><img class="rl-in" src="assets/img/lotus_top_in.webp" alt="" aria-hidden="true"></div></div></div></div></div></div><div class="pb-cl" style="left:-3%;top:79%;width:204px;animation-delay:-23s"><img class="pb-pad" src="assets/img/pad.webp" alt="" style="transform:rotate(59deg)"></div><img class="pb-pad pb-sm" src="assets/img/pad.webp" alt="" style="left:5%;top:calc(79% + 155px);width:91px;transform:rotate(321deg)"><div class="pb-cl" style="right:0%;top:88%;width:214px;animation-delay:-3s"><img class="pb-pad" src="assets/img/pad.webp" alt="" style="transform:rotate(347deg)"><div class="pb-on"><div class="rl rl-top"><img class="rl-sh" src="assets/img/lotus_top.webp" alt="" aria-hidden="true"><span class="rl-glow" aria-hidden="true"></span><span class="rl-rip" aria-hidden="true"></span><span class="rl-rip r2" aria-hidden="true"></span><span class="rl-rip r3" aria-hidden="true"></span><div class="rl-bl"><div class="rl-bob"><img class="rl-base" src="assets/img/lotus_top.webp" alt=""><div class="rl-iw"><img class="rl-in" src="assets/img/lotus_top_in.webp" alt="" aria-hidden="true"></div></div></div></div></div></div><div class="pb-k" style="top:8%;animation-delay:-36s;animation-duration:43s"><div class="pb-kw"><img src="assets/img/koi.webp" alt="" style="width:169px"></div></div><div class="pb-k rev" style="top:22%;animation-delay:-18s;animation-duration:49s"><div class="pb-kw"><img src="assets/img/koi.webp" alt="" style="width:119px"></div></div><div class="pb-k" style="top:36%;animation-delay:-23s;animation-duration:52s"><div class="pb-kw"><img src="assets/img/koi.webp" alt="" style="width:167px"></div></div><div class="pb-k rev" style="top:51%;animation-delay:-1s;animation-duration:54s"><div class="pb-kw"><img src="assets/img/koi.webp" alt="" style="width:115px"></div></div><div class="pb-k" style="top:65%;animation-delay:-47s;animation-duration:46s"><div class="pb-kw"><img src="assets/img/koi.webp" alt="" style="width:140px"></div></div><div class="pb-k rev" style="top:79%;animation-delay:-9s;animation-duration:49s"><div class="pb-kw"><img src="assets/img/koi.webp" alt="" style="width:153px"></div></div><img class="pb-pt" src="assets/img/petal8.webp" alt="" style="top:3%;width:39px;animation-delay:-33s;animation-duration:85s"><img class="pb-pt" src="assets/img/petal0.webp" alt="" style="top:44%;width:54px;animation-delay:-57s;animation-duration:83s"><img class="pb-pt" src="assets/img/petal5.webp" alt="" style="top:40%;width:42px;animation-delay:-48s;animation-duration:82s"><img class="pb-pt" src="assets/img/petal5.webp" alt="" style="top:12%;width:50px;animation-delay:-6s;animation-duration:87s"><img class="pb-pt" src="assets/img/petal1.webp" alt="" style="top:6%;width:42px;animation-delay:-67s;animation-duration:79s"><img class="pb-pt" src="assets/img/petal7.webp" alt="" style="top:33%;width:53px;animation-delay:-7s;animation-duration:69s"><img class="pb-pt" src="assets/img/petal0.webp" alt="" style="top:20%;width:56px;animation-delay:-48s;animation-duration:86s"><img class="pb-pt" src="assets/img/petal4.webp" alt="" style="top:18%;width:50px;animation-delay:-29s;animation-duration:55s"><img class="pb-pt" src="assets/img/petal5.webp" alt="" style="top:31%;width:36px;animation-delay:-8s;animation-duration:78s"><img class="pb-pt" src="assets/img/petal7.webp" alt="" style="top:86%;width:53px;animation-delay:-28s;animation-duration:70s"><span class="pb-b" style="left:32%;width:12px;height:12px;animation-delay:-13.6s;animation-duration:11s"></span><span class="pb-b" style="left:90%;width:9px;height:9px;animation-delay:-3.7s;animation-duration:17s"></span><span class="pb-b" style="left:7%;width:12px;height:12px;animation-delay:-10s;animation-duration:10s"></span><span class="pb-b" style="left:53%;width:8px;height:8px;animation-delay:-0.4s;animation-duration:11s"></span><span class="pb-b" style="left:44%;width:15px;height:15px;animation-delay:-9.4s;animation-duration:15s"></span><span class="pb-b" style="left:52%;width:7px;height:7px;animation-delay:-7.9s;animation-duration:11s"></span><span class="pb-b" style="left:54%;width:14px;height:14px;animation-delay:-7.5s;animation-duration:13s"></span><span class="pb-b" style="left:90%;width:7px;height:7px;animation-delay:-14s;animation-duration:13s"></span><span class="pb-b" style="left:85%;width:9px;height:9px;animation-delay:-3.6s;animation-duration:12s"></span><span class="pb-b" style="left:34%;width:15px;height:15px;animation-delay:-1.4s;animation-duration:13s"></span><span class="pb-b" style="left:4%;width:7px;height:7px;animation-delay:-3s;animation-duration:13s"></span><span class="pb-b" style="left:84%;width:13px;height:13px;animation-delay:-6.2s;animation-duration:14s"></span><span class="pb-b" style="left:43%;width:9px;height:9px;animation-delay:-4s;animation-duration:15s"></span><span class="pb-b" style="left:28%;width:12px;height:12px;animation-delay:-8.3s;animation-duration:12s"></span><span class="pb-b" style="left:84%;width:17px;height:17px;animation-delay:-2.4s;animation-duration:13s"></span><span class="pb-b" style="left:48%;width:10px;height:10px;animation-delay:-1.5s;animation-duration:15s"></span><span class="pb-st" style="left:33%;top:25%;animation-delay:-3.7s;--s:1.06"></span><span class="pb-st" style="left:40%;top:29%;animation-delay:-2.7s;--s:1.08"></span><span class="pb-st" style="left:75%;top:19%;animation-delay:-0.9s;--s:0.98"></span><span class="pb-st" style="left:19%;top:22%;animation-delay:-3.5s;--s:0.6"></span><span class="pb-st" style="left:77%;top:17%;animation-delay:-3.8s;--s:1.16"></span><span class="pb-st" style="left:28%;top:17%;animation-delay:-1.3s;--s:0.96"></span><span class="pb-st" style="left:33%;top:42%;animation-delay:-2.4s;--s:0.84"></span><span class="pb-st" style="left:80%;top:91%;animation-delay:-0.6s;--s:0.63"></span><span class="pb-st" style="left:45%;top:71%;animation-delay:-1.1s;--s:0.96"></span><span class="pb-st" style="left:24%;top:21%;animation-delay:-0.9s;--s:0.84"></span><span class="pb-st" style="left:34%;top:6%;animation-delay:-3.6s;--s:0.86"></span><span class="pb-st" style="left:77%;top:55%;animation-delay:-2.8s;--s:1.05"></span><span class="pb-st" style="left:83%;top:3%;animation-delay:-3.7s;--s:0.6"></span><span class="pb-st" style="left:74%;top:6%;animation-delay:-3.5s;--s:1.23"></span></div><header class="wrap" style="z-index:30">
+  <nav class="topnav bar" aria-label="Navigasi utama">
+    <a class="brand" href="index.html"><span class="logo-mark"><svg viewBox="-50 -50 100 100" aria-hidden="true"><g fill="#E8779F"><path d="M0 -8C12 -14 16 -32 6 -47C-6 -38 -10 -22 0 -8Z"/><path d="M0 -8C12 -14 16 -32 6 -47C-6 -38 -10 -22 0 -8Z" transform="rotate(90)"/><path d="M0 -8C12 -14 16 -32 6 -47C-6 -38 -10 -22 0 -8Z" transform="rotate(180)"/><path d="M0 -8C12 -14 16 -32 6 -47C-6 -38 -10 -22 0 -8Z" transform="rotate(270)"/></g><g fill="#F2A7C0"><path d="M0 -8C12 -14 16 -32 6 -47C-6 -38 -10 -22 0 -8Z" transform="rotate(45)"/><path d="M0 -8C12 -14 16 -32 6 -47C-6 -38 -10 -22 0 -8Z" transform="rotate(135)"/><path d="M0 -8C12 -14 16 -32 6 -47C-6 -38 -10 -22 0 -8Z" transform="rotate(225)"/><path d="M0 -8C12 -14 16 -32 6 -47C-6 -38 -10 -22 0 -8Z" transform="rotate(315)"/></g><circle r="14" fill="#1E6B4E"/><path d="M-2.8 -7.5h5.6v4.7h4.7v5.6H2.8v4.7h-5.6V2.8h-4.7v-5.6h4.7z" fill="#fff"/></svg></span><span><b>RODAKES</b><small>Rotasi alat kesehatan</small></span></a>
+    <div class="navlinks" id="navlinks">
+      <a href="index.html#cara">Cara kerja</a><a href="index.html#peran">Lima kelopak</a><a href="katalog.html">Katalog</a>
+      <a href="index.html#filosofi">Filosofi</a><a href="index.html#aman">Keamanan</a><a href="index.html#faq">FAQ</a>
+    </div>
+          <a class="btn ghost round" href="galeri.html">Masuk Petugas</a>
+      <a class="btn pink round" href="galeri.html">Pinjam Alat</a>
+        <button class="icon-btn menu-btn" type="button" data-menu="mnav" aria-expanded="false" aria-label="Buka menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </nav>
+  <div id="mnav" class="mnav glass">
+    <a href="index.html#cara">Cara kerja</a><a href="index.html#peran">Lima kelopak</a><a href="katalog.html">Katalog</a><a href="index.html#filosofi">Filosofi</a><a href="index.html#aman">Keamanan</a><a href="index.html#faq">FAQ</a>
+  </div>
+</header>
+<!-- ============ HERO ============ -->
+<section class="hero" id="atas">
+  <div class="hero-text rv">
+    <span class="badge-glass glass"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20C6 17 3 12 3 7C8 8 11 12 12 20ZM12 20C18 17 21 12 21 7C16 8 13 12 12 20ZM12 19C9 14 9 8 12 3C15 8 15 14 12 19Z" fill="#E8779F"/></svg>Rotasi Optimal Distribusi Alat Kesehatan</span>
+    <h1 class="h1">Satu alat,<br><span>mekar</span> untuk<br>banyak orang.</h1>
+    <p class="lead">Kursi roda, walker, nebulizer, dan tabung oksigen yang menganggur di rumah bisa dipinjam tetangga yang butuh. RODAKES menjadi jembatannya: identitas terverifikasi, uang ditahan aman, dan alat selalu dibersihkan sebelum berpindah tangan.</p>
+    <div class="grid g2" style="max-width:580px">
+      <a href="galeri.html" class="glass lift door">
+        <span class="ic" style="background:linear-gradient(150deg,#F06C9B,#B0386B)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></span>
+        <b>Pinjam Alat</b><span>Untuk peminjam dan Mitra pemilik alat. Satu akun bisa keduanya.</span><span style="font-weight:800;color:var(--pink3)">Daftar / masuk →</span>
+      </a>
+      <a href="galeri.html" class="glass lift door">
+        <span class="ic" style="background:linear-gradient(150deg,#3BB7B0,#0F5C63)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span>
+        <b>Masuk Petugas</b><span>Verifikator, Admin Keuangan, dan Pengelola RODAKES.</span><span style="font-weight:800;color:var(--teal)">Masuk →</span>
+      </a>
+    </div>
+    <div class="stats">
+      <div class="glass"><b style="color:var(--pink3)">Rp0</b><div>tarif Prioritas A</div></div>
+      <div class="glass"><b style="color:var(--green)">60%</b><div>sewa untuk Mitra</div></div>
+      <div class="glass"><b style="color:var(--teal)">6 alat</b><div>33 orang terbantu</div></div>
+    </div>
+  </div>
+  <div class="lotus-stage">
+    <div class="koi-orbit hide-sm" aria-hidden="true"><img src="assets/img/koi.webp" alt="" style="width:120px"><img class="k2" src="assets/img/koi.webp" alt="" style="width:90px"></div>
+    <div class="lotus-main" data-bloom role="button" tabindex="0" aria-label="Bunga teratai, klik untuk mekar lagi"><div class="rl rl-side"><img class="rl-sh" src="assets/img/lotus_side.webp" alt="" aria-hidden="true"><span class="rl-glow" aria-hidden="true"></span><span class="rl-rip" aria-hidden="true"></span><span class="rl-rip r2" aria-hidden="true"></span><span class="rl-rip r3" aria-hidden="true"></span><div class="rl-bl bloom-a"><div class="rl-bob"><img class="rl-base" src="assets/img/lotus_side.webp" alt="Bunga teratai merah muda mekar di air jernih"><div class="rl-iw"><img class="rl-in" src="assets/img/lotus_side_in.webp" alt="" aria-hidden="true"></div></div></div></div></div>
+    <div class="glass floaty hide-sm" style="left:0;top:60px"><span class="fi" style="background:#FDE6EE;color:var(--pink3)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="19" r="3"/><circle cx="18" cy="19" r="2"/><path d="M6 4h3l2 9h7M11 9h6"/></svg></span><span><b>Kursi Roda Standar</b><small>Tembalang · Rp5.000/hari</small></span></div>
+    <div class="glass floaty hide-sm" style="right:0;top:250px;animation-delay:-2s"><span class="fi" style="background:#DDF1E8;color:var(--green)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span><span><b>Lolos Mekar Bersih</b><small>6 langkah · 4 foto</small></span></div>
+    <div class="glass floaty hide-sm" style="left:60px;bottom:90px;animation-delay:-4s;flex-direction:column;align-items:flex-start;gap:0"><small>Kode serah terima</small><b style="font-size:22px;letter-spacing:.25em;color:var(--teal)">482 913</b></div>
+    <span class="glass hint">Klik bunga untuk mekar · klik air untuk riak</span>
+  </div>
+</section>
+
+<!-- ============ CARA KERJA ============ -->
+<section class="section" id="cara">
+  <p class="eyebrow" data-rv="left">Cara kerja</p>
+  <h2 class="h2" data-rv style="max-width:760px;margin-bottom:34px">Lima daun teratai, dari meminjam sampai alat mekar lagi.</h2>
+  <div class="steps">
+          <div class="glass lift step" data-rv="zoom"><span class="n" style="background:linear-gradient(150deg,#F06C9B,#C2457A)">1</span><b>Cari &amp; ajukan</b><span>Pilih alat di kecamatanmu, tentukan tanggal dan cara serah terima.</span><em>Peminjam</em></div>
+          <div class="glass lift step" data-rv="zoom"><span class="n" style="background:linear-gradient(150deg,#E8779F,#B0386B)">2</span><b>Mitra menerima</b><span>Alat berisiko tinggi dicek surat dokternya oleh Verifikator.</span><em>Mitra · Verifikator</em></div>
+          <div class="glass lift step" data-rv="zoom"><span class="n" style="background:linear-gradient(150deg,#3BB7B0,#0F5C63)">3</span><b>Bayar ke escrow</b><span>Transfer, e-wallet, atau QRIS dengan nominal unik. Uang ditahan RODAKES.</span><em>Admin Keuangan</em></div>
+          <div class="glass lift step" data-rv="zoom"><span class="n" style="background:linear-gradient(150deg,#4FA882,#1E6B4E)">4</span><b>Serah terima</b><span>Ketemuan gratis atau diantar. Kode 6 digit dan foto kondisi bersama.</span><em>Peminjam · Mitra</em></div>
+          <div class="glass lift step" data-rv="zoom"><span class="n" style="background:linear-gradient(150deg,#F2C14E,#C99A2E)">5</span><b>Mekar lagi</b><span>Alat kembali, Mitra mengisi Mekar Bersih, dana cair, deposit kembali.</span><em>Mitra</em></div>
+      </div>
+</section>
+
+<!-- ============ LIMA KELOPAK ============ -->
+<section class="section" id="peran">
+  <div class="roles">
+    <div class="ring" data-rv="left">
+      <div class="scale" style="position:absolute;inset:0">
+        <div class="core"><b style="color:#5A4210">RODAKES</b><small style="color:#6B5114;font-weight:600">jembatan aman</small></div>
+                  <button type="button" class="petal-btn on" data-role="0" data-color="#C2457A" data-grad="#FFF6F9,#F2A7C0" style="transform:rotate(0deg) translateY(-138px);background:#C2457A"><span style="transform:rotate(0deg)"><b>Peminjam</b><small>Pinjam Alat</small></span></button>
+                  <button type="button" class="petal-btn" data-role="1" data-color="#B0386B" data-grad="#FFF0F5,#EE97B5" style="transform:rotate(72deg) translateY(-138px);background:linear-gradient(180deg,#FFF0F5,#EE97B5)"><span style="transform:rotate(-72deg)"><b>Mitra</b><small>Pinjam Alat</small></span></button>
+                  <button type="button" class="petal-btn" data-role="2" data-color="#0F5C63" data-grad="#F0FAF9,#9ED8EE" style="transform:rotate(144deg) translateY(-138px);background:linear-gradient(180deg,#F0FAF9,#9ED8EE)"><span style="transform:rotate(-144deg)"><b>Verifikator</b><small>Masuk Petugas</small></span></button>
+                  <button type="button" class="petal-btn" data-role="3" data-color="#1E6B4E" data-grad="#F0F9F4,#A6D9BF" style="transform:rotate(216deg) translateY(-138px);background:linear-gradient(180deg,#F0F9F4,#A6D9BF)"><span style="transform:rotate(-216deg)"><b>Admin Keuangan</b><small>Masuk Petugas</small></span></button>
+                  <button type="button" class="petal-btn" data-role="4" data-color="#8A6A1E" data-grad="#FFFBEE,#F2D58A" style="transform:rotate(288deg) translateY(-138px);background:linear-gradient(180deg,#FFFBEE,#F2D58A)"><span style="transform:rotate(-288deg)"><b>Pengelola</b><small>Masuk Petugas</small></span></button>
+              </div>
+    </div>
+    <div class="role-panel">
+      <p class="eyebrow" style="color:var(--pink3)" data-rv="right">Lima kelopak, satu teratai</p>
+      <h2 class="h2" data-rv="right">Setiap orang hanya melihat tugasnya.</h2>
+      <p class="lead" style="font-size:16px">Klik satu kelopak untuk melihat apa yang dikerjakan peran itu.</p>
+              <div class="glass card role-box" data-box="0" >
+          <div class="row" style="margin-bottom:12px"><b style="font-size:22px;color:#C2457A">Peminjam</b><span class="pill info" style="margin-left:auto">Pintu Pinjam Alat</span></div>
+          <ul><li>Daftar dengan KTP, selfie, dan OTP nomor HP</li><li>Cari alat, ajukan pinjam, pilih ketemuan atau diantar</li><li>Bayar ke rekening bersama dengan nominal unik</li><li>Memberi kode serah terima dan menilai kebersihan alat</li></ul>
+        </div>
+              <div class="glass card role-box" data-box="1" hidden>
+          <div class="row" style="margin-bottom:12px"><b style="font-size:22px;color:#B0386B">Mitra</b><span class="pill info" style="margin-left:auto">Pintu Pinjam Alat</span></div>
+          <ul><li>Mendaftarkan alat dengan foto berkode dan video singkat</li><li>Menerima atau menolak permintaan pinjam</li><li>Mengisi checklist Mekar Bersih setelah alat kembali</li><li>Menerima 60% sewa + ongkos antar</li></ul>
+        </div>
+              <div class="glass card role-box" data-box="2" hidden>
+          <div class="row" style="margin-bottom:12px"><b style="font-size:22px;color:#0F5C63">Verifikator</b><span class="pill info" style="margin-left:auto">Pintu Masuk Petugas</span></div>
+          <ul><li>Mencocokkan KTP dengan selfie, cek NIK ganda</li><li>Memeriksa bukti status Prioritas A dan B</li><li>Memverifikasi alat baru sebelum tampil di katalog</li><li>Memeriksa surat dokter untuk alat risiko tinggi</li></ul>
+        </div>
+              <div class="glass card role-box" data-box="3" hidden>
+          <div class="row" style="margin-bottom:12px"><b style="font-size:22px;color:#1E6B4E">Admin Keuangan</b><span class="pill info" style="margin-left:auto">Pintu Masuk Petugas</span></div>
+          <ul><li>Mencocokkan bukti bayar dengan mutasi rekening</li><li>Mencairkan dana Mitra dan mengembalikan deposit</li><li>Memutuskan sengketa berdasarkan foto sebelum dan sesudah</li><li>Mencatat Dana Sosial dan Dana Perlindungan</li></ul>
+        </div>
+              <div class="glass card role-box" data-box="4" hidden>
+          <div class="row" style="margin-bottom:12px"><b style="font-size:22px;color:#8A6A1E">Pengelola</b><span class="pill info" style="margin-left:auto">Pintu Masuk Petugas</span></div>
+          <ul><li>Melihat laporan transaksi dan komisi</li><li>Mengatur tarif batas, komisi, dan ongkos zona</li><li>Menangani banding sengketa</li><li>Membuat dan menonaktifkan akun petugas</li></ul>
+        </div>
+          </div>
+  </div>
+</section>
+
+<!-- ============ KATALOG ============ -->
+<section class="section" id="katalog">
+  <div class="row" style="justify-content:space-between;margin-bottom:24px">
+    <div><p class="eyebrow" data-rv="left">Katalog</p><h2 class="h2" data-rv>Alat di sekitarmu</h2></div>
+    <a class="btn ghost round" href="katalog.html">Lihat semua alat →</a>
+  </div>
+  <div class="grid auto">
+          <a class="glass lift alat-card" data-rv="zoom" href="galeri.html">
+        <div class="alat-img"><span class="pill ok">Tersedia</span><img class="photo-bg" src="assets/img/alat/walker_lipat.webp" alt="" aria-hidden="true"><img class="photo" src="assets/img/alat/walker_lipat.webp" alt="Foto Walker Lipat" loading="lazy"><img class="lt" src="assets/img/lotus_top.webp" alt=""></div>
+        <div class="row" style="justify-content:space-between"><b style="font-size:16px">Walker Lipat</b><span class="pill ok">Risiko rendah</span></div>
+        <span class="small muted">📍 Semarang Barat · Mitra Kuncup</span>
+        <div class="row" style="justify-content:space-between;border-top:1px solid rgba(15,92,99,.1);padding-top:10px"><span><span class="price">Rp4.000</span><small class="muted"> /hari</small></span><small class="muted">deposit Rp100.000</small></div>
+      </a>
+          <a class="glass lift alat-card" data-rv="zoom" href="galeri.html">
+        <div class="alat-img"><span class="pill ok">Tersedia</span><img class="photo-bg" src="assets/img/alat/nebulizer_portabel.webp" alt="" aria-hidden="true"><img class="photo" src="assets/img/alat/nebulizer_portabel.webp" alt="Foto Nebulizer Portabel" loading="lazy"><img class="lt" src="assets/img/lotus_top.webp" alt=""></div>
+        <div class="row" style="justify-content:space-between"><b style="font-size:16px">Nebulizer Portabel</b><span class="pill mud">Risiko tinggi</span></div>
+        <span class="small muted">📍 Banyumanik · Mitra Mekar</span>
+        <div class="row" style="justify-content:space-between;border-top:1px solid rgba(15,92,99,.1);padding-top:10px"><span><span class="price">Rp8.000</span><small class="muted"> /hari</small></span><small class="muted">deposit Rp150.000</small></div>
+      </a>
+          <a class="glass lift alat-card" data-rv="zoom" href="galeri.html">
+        <div class="alat-img"><span class="pill ok">Tersedia</span><img class="photo-bg" src="assets/img/alat/kruk_ketiak.webp" alt="" aria-hidden="true"><img class="photo" src="assets/img/alat/kruk_ketiak.webp" alt="Foto Kruk Ketiak (sepasang)" loading="lazy"><img class="lt" src="assets/img/lotus_top.webp" alt=""></div>
+        <div class="row" style="justify-content:space-between"><b style="font-size:16px">Kruk Ketiak (sepasang)</b><span class="pill ok">Risiko rendah</span></div>
+        <span class="small muted">📍 Pedurungan · Mitra Mekar</span>
+        <div class="row" style="justify-content:space-between;border-top:1px solid rgba(15,92,99,.1);padding-top:10px"><span><span class="price">Rp3.000</span><small class="muted"> /hari</small></span><small class="muted">deposit Rp80.000</small></div>
+      </a>
+          <a class="glass lift alat-card" data-rv="zoom" href="galeri.html">
+        <div class="alat-img"><span class="pill ok">Tersedia</span><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 7h6v14H9zM10 3h4v4h-4zM12 11v6"/></svg></span><img class="lt" src="assets/img/lotus_top.webp" alt=""></div>
+        <div class="row" style="justify-content:space-between"><b style="font-size:16px">Tabung Oksigen 1 m³</b><span class="pill mud">Risiko tinggi</span></div>
+        <span class="small muted">📍 Gajahmungkur · Mitra Mekar</span>
+        <div class="row" style="justify-content:space-between;border-top:1px solid rgba(15,92,99,.1);padding-top:10px"><span><span class="price">Rp15.000</span><small class="muted"> /hari</small></span><small class="muted">deposit Rp300.000</small></div>
+      </a>
+          <a class="glass lift alat-card" data-rv="zoom" href="galeri.html">
+        <div class="alat-img"><span class="pill info">Dipinjam</span><img class="photo-bg" src="assets/img/alat/kursi_roda_standar.webp" alt="" aria-hidden="true"><img class="photo" src="assets/img/alat/kursi_roda_standar.webp" alt="Foto Kursi Roda Standar" loading="lazy"><img class="lt" src="assets/img/lotus_top.webp" alt=""></div>
+        <div class="row" style="justify-content:space-between"><b style="font-size:16px">Kursi Roda Standar</b><span class="pill ok">Risiko rendah</span></div>
+        <span class="small muted">📍 Tembalang · Mitra Mekar</span>
+        <div class="row" style="justify-content:space-between;border-top:1px solid rgba(15,92,99,.1);padding-top:10px"><span><span class="price">Rp5.000</span><small class="muted"> /hari</small></span><small class="muted">deposit Rp150.000</small></div>
+      </a>
+          <a class="glass lift alat-card" data-rv="zoom" href="galeri.html">
+        <div class="alat-img"><span class="pill mud">Menunggu dibersihkan</span><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4h3l2 8h6M10 9h6M9 21a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM18 21a2 2 0 1 0 0-4"/></svg></span><img class="lt" src="assets/img/lotus_top.webp" alt=""></div>
+        <div class="row" style="justify-content:space-between"><b style="font-size:16px">Kursi Roda Lipat Ringan</b><span class="pill ok">Risiko rendah</span></div>
+        <span class="small muted">📍 Tembalang · Mitra Mekar</span>
+        <div class="row" style="justify-content:space-between;border-top:1px solid rgba(15,92,99,.1);padding-top:10px"><span><span class="price">Rp6.000</span><small class="muted"> /hari</small></span><small class="muted">deposit Rp200.000</small></div>
+      </a>
+      </div>
+</section>
+
+<!-- ============ FILOSOFI ============ -->
+<section class="filo" id="filosofi">
+  <div class="row" style="gap:48px;align-items:center">
+    <div style="flex:1 1 440px" class="stack">
+      <p class="eyebrow" style="color:#F6B8CE" data-rv="left">Filosofi teratai</p>
+      <h2 class="h2" style="color:#fff;text-shadow:none" data-rv>Tumbuh dari banyak tangan, kembali mekar dengan bersih.</h2>
+      <p data-rv style="font-size:17px;line-height:1.75;margin:0">Teratai hidup di air berlumpur, tapi kelopaknya tetap bersih. Alat RODAKES pun berpindah dari rumah ke rumah. Sebelum dipinjam orang berikutnya, setiap alat melewati checklist Mekar Bersih: dibersihkan, didisinfeksi, dan bagian yang menyentuh mulut atau hidung diganti baru.</p>
+    </div>
+    <div class="grid g3" style="flex:1 1 560px">
+      <div class="glass-dark lift stage" data-rv="zoom"><div class="pic"><img src="assets/img/bud.webp" alt="Kuncup teratai kusam" style="height:130px;filter:sepia(.75) saturate(.6) brightness(.66) drop-shadow(0 10px 8px rgba(0,0,0,.35))"></div><b style="font-size:17px">Lumpur</b><p class="small" style="margin:0">Alat baru kembali dari peminjam. Status: menunggu dibersihkan.</p></div>
+      <div class="glass-dark lift stage" data-rv="zoom"><div class="pic"><img src="assets/img/lotus_side.webp" alt="Teratai mulai mekar" style="width:82%"></div><b style="font-size:17px">Air jernih</b><p class="small" style="margin:0">Mitra mengisi checklist Mekar Bersih dan memotret setiap langkah.</p></div>
+      <div class="glass-dark lift stage" data-rv="zoom"><div class="pic"><img src="assets/img/lotus_top.webp" alt="Teratai mekar penuh" style="width:100%"></div><b style="font-size:17px">Mekar</b><p class="small" style="margin:0">Lolos checklist, alat tampil Tersedia dan siap untuk peminjam berikutnya.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ KEAMANAN ============ -->
+<section class="section" id="aman">
+  <p class="eyebrow" data-rv="left">Aman untuk kedua pihak</p>
+  <h2 class="h2" data-rv style="max-width:760px;margin-bottom:28px">Tanpa posko, tetap aman. Uang ditahan sampai alat kembali bersih.</h2>
+  <div class="safety">
+          <div class="glass lift" data-rv="up"><span class="ic" style="background:linear-gradient(150deg,#F06C9B,#C2457A)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h18M5 10V20h14V10M12 3l9 5H3z"/></svg></span><span><b style="font-size:16px">Rekening bersama</b><br><span class="small muted" style="line-height:1.5">Sewa dan deposit ditahan RODAKES. Mitra dibayar setelah alat kembali tanpa sengketa.</span></span></div>
+          <div class="glass lift" data-rv="up"><span class="ic" style="background:linear-gradient(150deg,#3BB7B0,#0F5C63)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v14H4zM9 11a2 2 0 1 0 0-.1M14 10h4M14 14h3"/></svg></span><span><b style="font-size:16px">Identitas berlapis</b><br><span class="small muted" style="line-height:1.5">KTP, selfie memegang KTP, dan OTP. Satu NIK hanya untuk satu akun.</span></span></div>
+          <div class="glass lift" data-rv="up"><span class="ic" style="background:linear-gradient(150deg,#4FA882,#1E6B4E)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 11V7a5 5 0 0 1 10 0v4M5 11h14v10H5zM12 15v2"/></svg></span><span><b style="font-size:16px">Kode serah terima</b><br><span class="small muted" style="line-height:1.5">Status berubah menjadi Dipinjam hanya setelah Mitra memasukkan kode 6 digit milik Peminjam.</span></span></div>
+          <div class="glass lift" data-rv="up"><span class="ic" style="background:linear-gradient(150deg,#E8779F,#B0386B)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4zM12 17a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z"/></svg></span><span><b style="font-size:16px">Foto dari kamera</b><br><span class="small muted" style="line-height:1.5">Foto kondisi alat bertanggal otomatis, diambil saat serah terima dan pengembalian.</span></span></div>
+          <div class="glass lift" data-rv="up"><span class="ic" style="background:linear-gradient(150deg,#7CC6A4,#2F8F6B)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M5 7h14M5 7l-3 7h6zM19 7l-3 7h6z"/></svg></span><span><b style="font-size:16px">Pusat sengketa</b><br><span class="small muted" style="line-height:1.5">Kedua pihak kirim bukti 2×24 jam, keputusan 3×24 jam, banding satu kali.</span></span></div>
+          <div class="glass lift" data-rv="up"><span class="ic" style="background:linear-gradient(150deg,#F2C14E,#C99A2E)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V11M12 11c0-4 3-7 7-7 0 4-3 7-7 7zM12 14c0-3-2.5-5.5-6-5.5 0 3 2.5 5.5 6 5.5z"/></svg></span><span><b style="font-size:16px">Level kepercayaan</b><br><span class="small muted" style="line-height:1.5">Tunas, Kuncup, Mekar. Makin sering lancar, makin kecil deposit.</span></span></div>
+      </div>
+  <div class="glass donut" data-rv="zoom">
+    <div class="ring2"><i></i><b>Tarif sewa<small class="muted" style="font-size:12px">dibagi adil</small></b></div>
+    <div class="grid g2" style="flex:1;min-width:260px">
+      <span><b style="font-size:22px;color:#E8779F">60%</b> Mitra pemilik alat</span><span><b style="font-size:22px;color:#0F5C63">25%</b> RODAKES</span>
+      <span><b style="font-size:22px;color:#2F8F6B">10%</b> Dana Sosial (subsidi Prioritas)</span><span><b style="font-size:22px;color:#C99A2E">5%</b> Dana Perlindungan</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section faq" id="faq" style="max-width:1000px">
+  <p class="eyebrow" style="text-align:center;color:#0B5E86" data-rv>Pertanyaan umum</p>
+  <h2 class="h2" style="text-align:center;margin-bottom:26px" data-rv>Yang sering ditanyakan</h2>
+  <div class="stack">
+          <details class="glass" data-rv open><summary><i aria-hidden="true"></i>Apakah RODAKES punya gudang alat?</summary><p>Tidak. Alat tetap di rumah Mitra. RODAKES menjadi perantara: verifikasi identitas, rekening bersama, checklist kebersihan, dan pusat sengketa.</p></details>
+          <details class="glass" data-rv ><summary><i aria-hidden="true"></i>Bagaimana kalau alat yang kuterima rusak atau tidak sesuai?</summary><p>Laporkan dalam masa periksa 2 jam setelah serah terima. Uangmu kembali penuh dan Mitra terkena strike.</p></details>
+          <details class="glass" data-rv ><summary><i aria-hidden="true"></i>Siapa yang bisa meminjam gratis?</summary><p>Pemegang KIS-PBI atau SKTM (Prioritas A, gratis) dan lansia/penyandang disabilitas (Prioritas B, diskon 50%). Selisihnya ditanggung Dana Sosial.</p></details>
+          <details class="glass" data-rv ><summary><i aria-hidden="true"></i>Bisa bayar tunai?</summary><p>Tidak. Semua lewat transfer bank, e-wallet, atau QRIS ke rekening bersama supaya ada bukti yang jelas.</p></details>
+          <details class="glass" data-rv ><summary><i aria-hidden="true"></i>Alatnya dibersihkan bagaimana?</summary><p>Mitra mengisi checklist Mekar Bersih: lap sabun, disinfeksi alkohol 70%, ganti komponen sekali pakai, lalu foto. Peminjam berikutnya menilai kebersihannya.</p></details>
+          <details class="glass" data-rv ><summary><i aria-hidden="true"></i>Kalau alat yang kucari sedang dipinjam?</summary><p>Masuk daftar tunggu. Begitu alat kembali dan lolos Mekar Bersih, kamu dikabari.</p></details>
+      </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="section">
+  <div class="glass cta" data-rv="zoom">
+    <img class="hide-sm" src="assets/img/lotus_top.webp" alt="" style="position:absolute;left:20px;bottom:-30px;width:180px;filter:drop-shadow(-10px 16px 8px rgba(0,52,70,.3))">
+    <img class="hide-sm" src="assets/img/pad.webp" alt="" style="position:absolute;right:20px;top:-40px;width:170px;transform:rotate(40deg);filter:drop-shadow(-10px 16px 8px rgba(0,52,70,.3))">
+    <h2 class="h2">Punya alat kesehatan yang menganggur?</h2>
+    <p class="lead" style="text-align:center">Daftarkan sebagai Mitra. Alatmu tetap di rumah, kamu yang menentukan tarifnya, dan 60% sewa masuk ke rekeningmu.</p>
+    <div class="row" style="justify-content:center"><a class="btn pink round" href="galeri.html">Jadi Mitra</a><a class="btn ghost round" href="katalog.html">Cari alat</a></div>
+  </div>
+</section>
+
+<div class="player bar"><button type="button" data-music aria-pressed="false" aria-label="Putar atau jeda lagu Riak Teratai"><svg class="note" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg><span class="eq"><i></i><i></i><i></i></span></button><span class="t"><b>Riak Teratai</b><small>Lagu orisinal RODAKES</small></span></div>
+<footer class="pfoot bar">
+  <div class="wrap row" style="justify-content:space-between">
+    <span class="brand" style="margin:0"><span class="logo-mark"><svg viewBox="-50 -50 100 100" aria-hidden="true"><g fill="#E8779F"><path d="M0 -8C12 -14 16 -32 6 -47C-6 -38 -10 -22 0 -8Z"/><path d="M0 -8C12 -14 16 -32 6 -47C-6 -38 -10 -22 0 -8Z" transform="rotate(90)"/><path d="M0 -8C12 -14 16 -32 6 -47C-6 -38 -10 -22 0 -8Z" transform="rotate(180)"/><path d="M0 -8C12 -14 16 -32 6 -47C-6 -38 -10 -22 0 -8Z" transform="rotate(270)"/></g><g fill="#F2A7C0"><path d="M0 -8C12 -14 16 -32 6 -47C-6 -38 -10 -22 0 -8Z" transform="rotate(45)"/><path d="M0 -8C12 -14 16 -32 6 -47C-6 -38 -10 -22 0 -8Z" transform="rotate(135)"/><path d="M0 -8C12 -14 16 -32 6 -47C-6 -38 -10 -22 0 -8Z" transform="rotate(225)"/><path d="M0 -8C12 -14 16 -32 6 -47C-6 -38 -10 -22 0 -8Z" transform="rotate(315)"/></g><circle r="14" fill="#1E6B4E"/><path d="M-2.8 -7.5h5.6v4.7h4.7v5.6H2.8v4.7h-5.6V2.8h-4.7v-5.6h4.7z" fill="#fff"/></svg></span><b>RODAKES</b></span>
+    <span class="small">Copyright © 2026 RODAKES · mitafbr. All Rights Reserved.</span>
+    <span class="small">Tugas Rekayasa Perangkat Lunak · Teknik Informatika UDINUS</span>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('.petal-btn').forEach(function (b) {
+  b.addEventListener('click', function () {
+    document.querySelectorAll('.petal-btn').forEach(function (x) { x.classList.remove('on'); x.style.background = 'linear-gradient(180deg,' + x.dataset.grad + ')'; });
+    b.classList.add('on'); b.style.background = b.dataset.color;
+    document.querySelectorAll('.role-box').forEach(function (x) { x.hidden = x.dataset.box !== b.dataset.role; if (!x.hidden) { x.classList.remove('rv'); void x.offsetWidth; x.classList.add('rv'); } });
+  });
+});
+</script>
+<a href="galeri.html" class="glass" style="position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:60;padding:10px 18px;border-radius:999px;font:700 13.5px 'Plus Jakarta Sans',sans-serif;color:var(--teal);text-decoration:none;white-space:nowrap;box-shadow:0 10px 30px -12px rgba(6,74,122,.45)">Versi pajangan · Lihat galeri sistem →</a>
+<div class="fx-layer" aria-hidden="true"></div>
+<button type="button" class="sfx-btn bar" data-sfx aria-pressed="true" aria-label="Nyalakan atau matikan suara klik"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path class="sfx-on" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/><path class="sfx-off" d="M17 9l5 6M22 9l-5 6"/></svg><span>Suara</span></button>
+</div>
+<script src="assets/js/app.js?v=3"></script>
+</body>
+</html>
