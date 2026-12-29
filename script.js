@@ -5,7 +5,7 @@ const PROJECTS = [
   {
     name: 'Kulkasku', sub: 'Pengingat sayur & buah sebelum layu', kind: 'Mobile · Web',
     demo: 'https://kulkasku-blue.vercel.app/',
-    apk: 'https://github.com/mitafbr/portofolio/releases/download/kulkasku/app-release.apk',
+    apk: 'unduh/kulkasku.apk',
     shots: [   // screenshot memakai data contoh, bukan data asli
       ['img/kulkasku-kulkas.webp', 'Kulkas dua pintu yang terbuka dengan daftar isinya'],
       ['img/kulkasku-detail.webp', 'Detail bahan dengan perkiraan tanggal layu'],
