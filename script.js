@@ -5,8 +5,7 @@ const PROJECTS = [
   {
     name: 'Kulkasku', sub: 'Pengingat sayur & buah sebelum layu', kind: 'Mobile · Web',
     demo: 'https://kulkasku-blue.vercel.app/',
-    apk: 'https://github.com/mitafbr/kulkasku/releases/latest/download/app-release.apk',
-    code: 'https://github.com/mitafbr/kulkasku',
+    apk: 'https://github.com/mitafbr/portofolio/releases/download/kulkasku/app-release.apk',
     shots: [   // screenshot memakai data contoh, bukan data asli
       ['img/kulkasku-kulkas.webp', 'Kulkas dua pintu yang terbuka dengan daftar isinya'],
       ['img/kulkasku-detail.webp', 'Detail bahan dengan perkiraan tanggal layu'],
@@ -33,15 +32,14 @@ const PROJECTS = [
   },
   {
     name: 'RODAKES', sub: 'Rotasi Optimal Distribusi Alat Kesehatan', kind: 'Web',
-    demo: 'https://mitafbr.github.io/Rodakes-Teratai/',
-    code: 'https://github.com/mitafbr/Rodakes-Teratai',
+    demo: 'rodakes/',
     shots: [   // screenshot memakai data contoh, bukan data asli
       ['img/rodakes-beranda.webp', 'Beranda RODAKES dengan bunga teratai'],
       ['img/rodakes-peminjam.webp', 'Beranda peminjam'],
       ['img/rodakes-alat.webp', 'Halaman kelola alat']
     ],
     c: ['#6cb8ff', '#6fe0b0', '#b9dcff'],
-    desc: 'Alat kesehatan tidak selalu harus dibeli, kok. RODAKES mempertemukan warga Semarang yang butuh dengan tetangga yang punya alat menganggur. Uang ditahan di rekening bersama sampai alat kembali, dan sebagian sewa masuk Dana Sosial untuk meringankan peminjam prioritas. Website-nya berisi beranda, katalog, dan galeri dashboard; sistem lengkapnya ada di repo.',
+    desc: 'Alat kesehatan tidak selalu harus dibeli, kok. RODAKES mempertemukan warga Semarang yang butuh dengan tetangga yang punya alat menganggur. Uang ditahan di rekening bersama sampai alat kembali, dan sebagian sewa masuk Dana Sosial untuk meringankan peminjam prioritas. Website-nya berisi beranda, katalog, dan galeri dashboard dari sistem lengkapnya.',
     tags: ['PHP', 'MariaDB', 'Docker', 'JavaScript', 'WebGL']
   },
   {
